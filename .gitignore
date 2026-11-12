@@ -1,0 +1,2 @@
+# Claude Code の、その PC だけの許可ルール（コマンドに入った鍵が残ることがあるので記録しない）
+**/.claude/settings.local.json
